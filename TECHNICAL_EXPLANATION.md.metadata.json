@@ -1,0 +1,5 @@
+{
+  "artifactType": "ARTIFACT_TYPE_OTHER",
+  "summary": "Comprehensive technical documentation explaining the Iron Lady automation tool architecture, including data ingestion flow, Google AI Studio integration for story summarization, direct backend triggers without third-party services, automated email workflow via Resend API, and efficiency metrics showing 15-minute manual savings per student with scaling potential from 10 to 1,000 success stories.",
+  "updatedAt": "2026-02-01T16:11:22.714675Z"
+}
